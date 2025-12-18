@@ -13,7 +13,6 @@ export function Navbar() {
     { href: "/about", label: "About Us" },
     { href: "/services", label: "Services" },
     { href: "/training", label: "Training" },
-    { href: "/careers", label: "Careers" },
     { href: "/contact", label: "Contact" },
   ];
 
